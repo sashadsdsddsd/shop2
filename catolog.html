@@ -1,0 +1,81 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог — Royal Jewelry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header>
+        <h1>💎 Royal Jewelry</h1>
+
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="catolog.html">Каталог</a>
+            <a href="cart.html">🛒 Кошик (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <!-- Каталог -->
+    <main class="catalog">
+        <h2>Наш каталог</h2>
+
+        <div class="products">
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500" alt="Золота каблучка">
+                <h3>Золота каблучка</h3>
+                <p>12 500 грн</p>
+                <button onclick="addToCart('Золота каблучка', 12500)">Додати до кошика</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=500" alt="Перлинне намисто">
+                <h3>Перлинне намисто</h3>
+                <p>9 500 грн</p>
+                <button onclick="addToCart('Перлинне намисто', 9500)">Додати до кошика</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?w=500" alt="Срібні сережки">
+                <h3>Срібні сережки</h3>
+                <p>6 500 грн</p>
+                <button onclick="addToCart('Срібні сережки', 6500)">Додати до кошика</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500" alt="Золотий браслет">
+                <h3>Золотий браслет</h3>
+                <p>18 000 грн</p>
+                <button onclick="addToCart('Золотий браслет', 18000)">Додати до кошика</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500" alt="Діамантове кольє">
+                <h3>Діамантове кольє</h3>
+                <p>45 000 грн</p>
+                <button onclick="addToCart('Діамантове кольє', 45000)">Додати до кошика</button>
+            </div>
+
+            <div class="product">
+                <img src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?w=500" alt="Срібна підвіска">
+                <h3>Срібна підвіска</h3>
+                <p>5 000 грн</p>
+                <button onclick="addToCart('Срібна підвіска', 5000)">Додати до кошика</button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Підвал -->
+    <footer>
+        <p>© 2026 Royal Jewelry</p>
+    </footer>
+
+    <script src="scripy.js"></script>
+</body>
+</html>

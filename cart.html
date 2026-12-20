@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошик — Royal Jewelry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка сайту -->
+    <header>
+        <h1>💎 Royal Jewelry</h1>
+
+        <nav>
+            <a href="index.html">Головна</a>
+            <a href="catolog.html">Каталог</a>
+            <a href="cart.html">🛒 Кошик (<span id="cart-count">0</span>)</a>
+        </nav>
+    </header>
+
+    <!-- Вміст кошика -->
+    <main class="cart">
+        <h2>🛒 Мій кошик</h2>
+
+        <div id="cart-items"></div>
+
+        <h2 id="total">Разом: 0 грн</h2>
+
+        <button onclick="clearCart()" class="clear-button">
+            Очистити кошик
+        </button>
+
+        <!-- Оформлення замовлення -->
+        <h2>Оформлення замовлення</h2>
+
+        <form id="order-form">
+            <input type="text" id="customer-name" placeholder="Ваше ім'я" required>
+            <input type="tel" id="customer-phone" placeholder="Номер телефону" required>
+            <input type="text" id="customer-city" placeholder="Місто" required>
+            <input type="text" id="customer-address" placeholder="Адреса доставки" required>
+
+            <button type="submit">Оформити замовлення</button>
+        </form>
+
+        <!-- Повідомлення про замовлення -->
+        <div id="order-result"></div>
+    </main>
+
+    <!-- Підвал -->
+    <footer>
+        <p>© 2026 Royal Jewelry</p>
+    </footer>
+
+    <script src="scripy.js"></script>
+</body>
+</html>

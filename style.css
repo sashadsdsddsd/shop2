@@ -1,0 +1,185 @@
+
+/* Загальні налаштування */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff5f8;
+    color: #442b35;
+}
+
+/* Шапка */
+header {
+    background: #f3d3df;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #9b536e;
+    margin-top: 0;
+}
+
+nav a {
+    display: inline-block;
+    margin: 10px;
+    color: #66394c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Головна сторінка */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #f8dce7, #fff5f8);
+}
+
+.hero h2 {
+    font-size: 35px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background: #a85c79;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+/* Інформаційний блок */
+.info {
+    text-align: center;
+    padding: 45px 20px;
+}
+
+/* Каталог */
+.catalog {
+    padding: 30px;
+    text-align: center;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.product {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #e5c8d2;
+}
+
+.product img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product h3 {
+    color: #9b536e;
+}
+
+.product p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Кнопки */
+button {
+    background: #a85c79;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover,
+.button:hover {
+    background: #80425d;
+}
+
+/* Кошик */
+.cart {
+    max-width: 750px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #e5c8d2;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    border-bottom: 1px solid #ead5de;
+}
+
+.clear-button {
+    background: #777;
+    margin-bottom: 20px;
+}
+
+/* Форма замовлення */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input {
+    padding: 13px;
+    border: 1px solid #d9b7c5;
+    border-radius: 7px;
+    font-size: 16px;
+}
+
+/* Результат замовлення */
+#order-result {
+    margin-top: 25px;
+    line-height: 1.7;
+    color: #80425d;
+}
+
+/* Підвал */
+footer {
+    background: #f3d3df;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Для телефонів */
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 25px;
+    }
+
+    .cart {
+        margin: 15px;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+    }
+}
